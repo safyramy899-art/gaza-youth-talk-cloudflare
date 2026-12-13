@@ -1,0 +1,9 @@
+{
+  "name": "Gaza Youth Talk & Smart Coach",
+  "short_name": "GazaYouthTalk",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "description": "Grade 7 English Mobile Learning App by Teacher Abeer Mahmoud Taneera"
+}
